@@ -11,6 +11,6 @@ The image below shows a standard local deployment and usage of MLTE in a single 
 
 The image below shows one way to do a remote deployment where the MLTE backend and frontend servers are running in a separate server/container than the computer that is using it. Do note that, in this case, the MLTE library is still installed locally. Note that for the Frontend to reach the Backend in this setup, the Frontend Server has to be built with the proper env var pointing at the externally available address of the Backend Server. This is more easily done when the Frontend and Backend servers are deployed as containers.
 
-<img width="821" height="490" alt="MLTE Architecture - Remote" src="https://github.com/user-attachments/assets/cfbaf1f2-ddd3-4180-bfdb-65007926e137" />
+<img width="821" height="490" alt="MLTE Architecture - Remote" src="https://github.com/user-attachments/assets/f9b1c878-ccfe-4ced-90d9-233cc3cb5f51" />
 
 A variation of the deployment above, not shown, that would not require locally installing the MLTE library, would be to create a client to access the backend API directly instead.
